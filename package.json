@@ -1,0 +1,12 @@
+{
+  "name": "room",
+  "version": "1.0.0",
+  "description": "Simple HTML project for Hack Club",
+  "main": "index.html",
+  "scripts": {
+    "start": "echo \"This is a static HTML project. Open index.html in a browser.\""
+  },
+  "keywords": ["hackclub", "html", "project"],
+  "author": "",
+  "license": "MIT"
+}
